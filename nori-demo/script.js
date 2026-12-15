@@ -1,0 +1,3 @@
+function goal(name){if(typeof window.ym==='function' && window.counterId) ym(window.counterId,'reachGoal',name);}
+document.querySelector('#cta')?.addEventListener('click',()=>{document.querySelector('#details').hidden=false;goal('cta_click');});
+document.querySelector('#demo')?.addEventListener('submit',e=>{e.preventDefault();goal('form_submit');document.querySelector('#result').textContent='Тестовая заявка принята. Данные не отправляются на сервер.';});
